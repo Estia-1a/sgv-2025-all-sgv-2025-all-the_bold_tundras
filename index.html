@@ -1,14 +1,174 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TOUDGHA TRAVELS | Explore the World</title>
 
-    <link rel="stylesheet" href="styles/desktop.css" media="screen and (min-width: 768px)"> 
-    <link rel="stylesheet" href="styles/mobile.css" media="screen and (max-width: 767px)"> 
-    <title>Site Projet SGV 2025 - Tundras</title>
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ------------------------------
+           GLOBAL STYLES
+        ------------------------------ */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff;
+            color: #1b2a41;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ------------------------------
+           HEADER
+        ------------------------------ */
+        header {
+            width: 100%;
+            padding: 20px 50px;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 10;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(6px);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #0a3d62;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+        }
+
+        nav ul li a {
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #e6a545; /* gold accent */
+        }
+
+        /* ------------------------------
+           HERO SECTION
+        ------------------------------ */
+        .hero {
+            height: 100vh;
+            width: 100%;
+            background: 
+                linear-gradient(
+                    rgba(0, 0, 0, 0.35),
+                    rgba(0, 0, 0, 0.35)
+                ),
+                url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80');
+            /* Replace with your own background image if desired */
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+            color: #ffffff;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            text-shadow: 0px 2px 8px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 650px;
+            margin: 0 auto 30px auto;
+            text-shadow: 0px 2px 6px rgba(0,0,0,0.5);
+        }
+
+        .hero a.cta-btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background-color: #e6a545;
+            color: #fff;
+            font-size: 1.1rem;
+            font-weight: 600;
+            border-radius: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .hero a.cta-btn:hover {
+            background-color: #cf8f2c;
+            transform: translateY(-3px);
+        }
+
+        /* ------------------------------
+           RESPONSIVE DESIGN
+        ------------------------------ */
+        @media (max-width: 768px) {
+            header {
+                padding: 15px 25px;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            nav ul {
+                gap: 15px;
+            }
+        }
+    </style>
 </head>
 <body>
-    
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <div class="logo">TOUDGHA TRAVELS</div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Destinations</a></li>
+                <li><a href="#">Travel Styles</a></li>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Explore the World with TOUDGHA TRAVELS</h1>
+            <p>Crafting bespoke journeys and unforgettable experiences across the globe. Your next adventure begins here.</p>
+            <a href="#" class="cta-btn">Start Your Adventure</a>
+        </div>
+    </section>
+
 </body>
 </html>
+
+
+
